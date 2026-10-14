@@ -50,6 +50,7 @@ Preprint version of the article **must be shared** unless it conflicts with the 
 
 -  Preprint servers registry [ASAPbio](https://asapbio.org/preprint-servers)
 -  Preprint server for lingustics [Lingbuzz](https://lingbuzz.net/)
+-  Early research platform for social sciences [SSRN] (https://www.ssrn.com/ssrn/)
 
 ## Pre-registration of research 
 Pre-registration of research (hypotheses, methodology) will ensure greater transparency.
