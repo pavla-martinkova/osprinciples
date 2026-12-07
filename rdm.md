@@ -25,6 +25,8 @@ Checklist [How FAIR are your data](https://zenodo.org/records/3739188).
 - **I**nteroperable thanks to open formats and standards.
 - **R**eusable  thanks to providing context through metadata and documentation.
 
+More on FAIR principles on [GO FAIR](https://www.gofair.foundation/fair-principles)
+
 ---
 
 [langinlife.muni.cz](https://langinlife.muni.cz/en) |  langinlife.os@phil.muni.cz

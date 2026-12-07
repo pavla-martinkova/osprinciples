@@ -2,12 +2,12 @@
 
 # Publishing an article | Step by step guide 📄
 
-📧 For assistance with selecting a journal and checking compliance with OA principles, selecting a repository, or creating a publication record, please do not hesitate to contact OS support.
+📧 For assistance with selecting a journal and checking compliance with OA principles, selecting a repository, or creating a publication record, please do not hesitate to contact administrative team at **langinlife.os@phil.muni.cz**
 
 ## 1.1 Publishing in an open journal
-The publisher will make the article available on their website. There might be a fee, the APC (Article Processing Charge).
+The publisher will make the article available on their website. There might be a fee – the APC (Article Processing Charge) – which will be covered by the project. The article also needs to be deposited in a trusted repository.
 
-❗**CC BY 4.0 license** is required. More restrictive licenses (NC, ND, SA) are accepted only if the publisher does not offer a CC BY 4.0 license.
+❗**CC BY 4.0 license** is required. More restrictive licenses (NC, ND, SA) are accepted only if the publisher does not offer a CC BY 4.0 license. The license allows the author to keep copyright to their work.
 
 <details markdown="1">
 
@@ -33,7 +33,7 @@ Acceptable versions for depositing:
 - **Author Accepted Manuscript** – version after peer-review
 - **Version of Record** – final version
 
-❗ Publishers have various conditions, which often include embargoes. It is always necessary to familiarize yourself with these conditions before submitting an article. 
+❗ Publishers have various conditions and usually do not grant sufficient rights to fullfill project requirements. It is always necessary to familiarize yourself with these conditions before submitting an article. 
 
 - Tool for checking journals‘ policies [Open Policy Finder](https://openpolicyfinder.jisc.ac.uk/)
 
@@ -50,7 +50,7 @@ Preprint version of the article **must be shared** unless it conflicts with the 
 
 -  Preprint servers registry [ASAPbio](https://asapbio.org/preprint-servers)
 -  Preprint server for lingustics [Lingbuzz](https://lingbuzz.net/)
--  Early research platform for social sciences [SSRN] (https://www.ssrn.com/ssrn/)
+-  Various preprint servers: [OSF Preprints](https://osf.io/preprints/discover)
 
 ## Pre-registration of research 
 Pre-registration of research (hypotheses, methodology) will ensure greater transparency.
@@ -63,13 +63,13 @@ If a journal offers open peer-review (meaning that the reviews are published alo
 ## 3 After the article is accepted for publication
 
 ## Repository submission
-All articles need to be **uploaded to a repository under CC BY 4.0 license**, even those openly available at publisher‘s website.
+All articles need to be **published to a repository under CC BY 4.0 license**, even those openly available at publisher‘s website.
 
 -  Institutional repositories:
     - [Masaryk University](https://is.muni.cz/repozitar/?lang=en)
     - [Charles University](https://dspace.cuni.cz/?locale-attribute=en)
     - [Institute of Psychology of the Czech Academy of Sciences](https://asep.lib.cas.cz/arl-cav/en/search/)
--  General repository [Zenodo](https://zenodo.org/); project community to which outputs can be assigned: [zenodo.org/communities/langinlife](https://zenodo.org/communities/langinlife)
+-  General repository [Zenodo](https://zenodo.org/); project community to which outputs should be linked: [zenodo.org/communities/langinlife](https://zenodo.org/communities/langinlife)
 
 ## Data sharing
 If the publisher's conditions allow, the data can be uploaded to a repository even before the article is published, in line with the principle of early access to results.

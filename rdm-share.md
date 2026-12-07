@@ -2,7 +2,7 @@
 
 # Sharing research data 🔍
 
-📧 Do not hesitate to consult any aspect of the data sharing with OS support.
+📧 Do not hesitate to consult any aspect of the data sharing with administrative team at **langinlife.os@phil.muni.cz**
 
 ## Which data needs to be open
 - Data supporting peer-reviewed publications produced within the project.
@@ -11,12 +11,12 @@
 
 „*Publication of data mainly concerns underlying data related to peer reviewed publication that is necessary to verify the results presented in such publication (...) Whether raw or processed data will be stored in the repository depends on the customs of the field, the context, and the type of data collected or created.*“
 
-In **justified cases**, data may be kept closed, made available on request or after an embargo period. **Metadata** must always be published. 
+In **justified cases**, data may be kept closed, made available on request, or after an embargo period. **Metadata** must always be published. 
 
 ❗ If there are…​
 - no data related to the publication,​
 - re-used data which are already published,​
-- legitimate reasons for non disclosure or embargo​
+- legitimate reasons for non disclosure (see below) or embargo
 
 …it has to be explained in the DMP. 
 
@@ -37,15 +37,12 @@ Data needs to be published **in a trusted repository**. The publisher's platform
 
 ### Recommended repositories
 - [re3data.org](https://www.re3data.org/): data repositories registry with search and filter options
-- [LINDAT/CLARIAH-CZ](https://lindat.mff.cuni.cz/repository/): for linguistic research data
-- [CSDA](https://archivdv.soc.cas.cz/): Czech Social Science Data Archive, for social science research data
+- [LINDAT/CLARIAH-CZ](https://lindat.mff.cuni.cz/repository/): for linguistic and humanities research data
+- [CSDA](https://archivdv.soc.cas.cz/): Czech Social Science Data Archive, for social sciences research data
 
 If there is no suitable subject-specific repository, general repositories can be used.
-- [Zenodo](https://zenodo.org/) maintained by CERN; Community for LangInLife project: [zenodo.org/communities/langinlife](https://zenodo.org/communities/langinlife)
-- [Figshare](https://figshare.com/) maintained by Digital Science Company
-- [Dryad](https://datadryad.org/) community-run with curatorial oversight
-- [Dataverse](https://dataverse.org/) maintained by Harvard
-- [Národní datový repozitář](https://data.narodni-repozitar.cz/) maintained by CESNET
+- [Zenodo](https://zenodo.org/) maintained by CERN; Community for the LangInLife project: [zenodo.org/communities/langinlife](https://zenodo.org/communities/langinlife)
+- [Národní datový repozitář](https://datarepo.eosc.cz/) Czech national multi-discipline repository
 
 Data needs to be stored in a suitable format and adequately described by metadata, in accordance with subject specific standards. Adequate documentation will ensure that data is comprehensible for re-users.
 
@@ -82,13 +79,12 @@ The list is based on [General recommendations for metadata description of resear
 </details>
 
 ### Why and how to provide a README file
-README file is a manual for the dataset. It is uploaded to the repository alongside the dataset. You can use a template provided by the collective of Czech Data Stewards on Github.
+README file is a manual for the dataset. It is uploaded to the repository alongside the dataset. It can be useful especially in case of multi-discipline repositories (like Zenodo) with insufficient metadata fields, to provide additional information. You can use a template provided by the collective of Czech Data Stewards on Github.
 - [README file templates](https://github.com/Czech-Data-Steward-Community/README_FILES_EXAMPLES)
 
 ## Checklist for published datasets ✅
 What criteria must published dataset meet to be recognized as a project output.
 
-- Non-anonymised sensitive or personal data are NOT included.
 - DOI (or another persistent identifier) is assigned.
 - Data are deposited in a trusted repository under a clearly stated licence (CC BY 4.0 or equivalent).
 - Data are deposited in an appropriate format.

@@ -20,7 +20,7 @@ What criteria must a publication meet to be recognized as a project output.
   
  - Was verifiably produced within the project; it was submitted after the project has started and author has signed the contract.
  - Contains project acknowledgement.
- - Research data supporting findings in the publication are stored in a trusted repository and linked to the article by metadata. If legal requirements allow, data are published under **CC BY 4.0** or similar license.
+ - Research data supporting findings in the publication are stored in a trusted repository and linked to the article by metadata.
  - Meets the criteria for inclusion in RIV (Czech register of scientific outcomes) as an expected outcome and will be submitted on behalf of the institution.
  - DOI is assigned.
  - For articles: The version after peer review or the final version is uploaded to a trusted repository under a **CC BY 4.0** license. This also applies if the article was published in an open journal.
