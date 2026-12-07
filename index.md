@@ -21,7 +21,7 @@ This material is intended for researchers on [the LangInLife project](https://la
 ## Diagram of publication process
 [Display full version (PDF) →](/diagram/pub_diagram.pdf)
 
-<img src="/osprinciples/diagram/pub_diagram.png" alt="Diagram of publication process" style="width: 40%;">
+<img src="/osprinciples/diagram/pub_diagram.png" alt="Diagram of publication process" style="width: 60%;">
 
 ---
 
