@@ -10,11 +10,6 @@ This material is intended for researchers on [the LangInLife project](https://la
 - Pavla Martinková – OS manager
 - Jiří Šťastný – financial manager
 
-## Diagram of publication process
-[Display full version (PDF) →](/diagram/pub_diagram.pdf)
-
-<img src="/osprinciples/diagram/pub_diagram.png" alt="Diagram of publication process" style="width: 60%;">
-
 ## Resources on Open Science
 
 - [Open Science @ MU](https://www.openscience.muni.cz/en)
@@ -22,6 +17,11 @@ This material is intended for researchers on [the LangInLife project](https://la
 - [Open Science @ CAS](https://openscience.lib.cas.cz/en/)
 - [Národní platforma Open Science (Czech only)](https://openscience.cz)
 - [Open Science policy for OP JAK/P JAC projects](https://opjak.cz/wp-content/uploads/2025/07/P-JAC-Open-Science-Policy.pdf)
+
+## Diagram of publication process
+[Display full version (PDF) →](/diagram/pub_diagram.pdf)
+
+<img src="/osprinciples/diagram/pub_diagram.png" alt="Diagram of publication process" style="width: 40%;">
 
 ---
 
