@@ -36,20 +36,20 @@ In **justified cases**, data may be kept closed, made available on request, or a
 Data needs to be published **in a trusted repository**. The publisher's platform (data supplement) is not sufficient, even if DOI has been assigned this way.
 
 ### Recommended repositories
+The first choice should be a curated, subject-specific repository, if there is one.
+- [LINDAT/CLARIAH-CZ](https://lindat.mff.cuni.cz/repository/): suitable for linguistic and humanities research data 
+- [CSDA](https://archivdv.soc.cas.cz/): Czech Social Science Data Archive; suitable for social sciences research data
 - [re3data.org](https://www.re3data.org/): data repositories registry with search and filter options
-- [LINDAT/CLARIAH-CZ](https://lindat.mff.cuni.cz/repository/): for linguistic and humanities research data
-- [CSDA](https://archivdv.soc.cas.cz/): Czech Social Science Data Archive, for social sciences research data
 
 If there is no suitable subject-specific repository, general repositories can be used.
 - [Zenodo](https://zenodo.org/) maintained by CERN; Community for the LangInLife project: [zenodo.org/communities/langinlife](https://zenodo.org/communities/langinlife)
 - [Národní datový repozitář](https://datarepo.eosc.cz/) Czech national multi-discipline repository
 
-Data needs to be stored in a suitable format and adequately described by metadata, in accordance with subject specific standards. Adequate documentation will ensure that data is comprehensible for re-users.
+## How to publish research data
+Data needs to be stored in a suitable format and adequately described by metadata, in accordance with subject-specific standards. Adequate documentation will ensure that data is comprehensible for re-users.
 
 - [File formats recommended by the UK Data Service](https://ukdataservice.ac.uk/learning-hub/research-data-management/format-your-data/recommended-formats)
 - [FAIRsharing.org](https://fairsharing.org/): database of standards, formats, and other resources for FAIR data
-
-## How to publish research data
 
 ### What metadata to provide
 Metadata help others find and reuse the data. The following is usually part of the repository submission process:
@@ -79,7 +79,7 @@ The list is based on [General recommendations for metadata description of resear
 </details>
 
 ### Why and how to provide a README file
-README file is a manual for the dataset. It is uploaded to the repository alongside the dataset. It can be useful especially in case of multi-discipline repositories (like Zenodo) with insufficient metadata fields, to provide additional information. You can use a template provided by the collective of Czech Data Stewards on Github.
+README file is like a recipe for the dataset. It is uploaded to the repository alongside the data itself. It can be useful especially in case of multi-discipline repositories (like Zenodo) with insufficient metadata, to provide additional information. You can use a template provided by the collective of Czech Data Stewards on Github.
 - [README file templates](https://github.com/Czech-Data-Steward-Community/README_FILES_EXAMPLES)
 
 ## Checklist for published datasets ✅
