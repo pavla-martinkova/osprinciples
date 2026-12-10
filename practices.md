@@ -20,6 +20,8 @@ Citizen Science is the involvement of stakeholders other than scientists in the 
 
 - [Ten Principles of Citizen Science – European Citizen Science Association (ECSA)](https://www.ecsa.ngo/10-principles/)
 - [Database of Czech Citizen Science projects](https://citizenscience.cz/) and information on Citizen Science principles (in Czech)
+- [European Citizen Science Platform](https://citizenscience.eu/) with projects and training resources
+- [European Citizen Science Association](https://www.ecsa.ngo/)
 
 ---
 
