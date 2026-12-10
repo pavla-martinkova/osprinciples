@@ -1,29 +1,29 @@
 [Home](/osprinciples/index) | [Open Access to publications](/osprinciples/oa) | [Publishing an article](/osprinciples/oa-articles) | [Publishing a monograph](/osprinciples/oa-books) | [Sharing research data](/osprinciples/rdm-share) | [Research data management](/osprinciples/rdm) | [Other practices](/osprinciples/practices) |
 
 # Research data management 💻
-
 Data management is described in detail in the project's Data Management Plan.
 
 - [Data Management Plan on Zenodo](https://doi.org/10.5281/zenodo.16419710)
 
 ## How to handle data during the project
-
 The underlying principle is that the data should remain understandable even in case of departure of key project members or other unexpected events.
 
 - Consistent naming of files and folders.
 - Sufficient documentation, for example, the meaning of column names in tables or abbreviations used.
-- Secure storage and backup to ensure that data is stored in at least two locations.
-  - [Recommendations for the usage of storages](https://it.muni.cz/en/overviews/recommendations-for-the-usage-of-storages) for MU, but categorisation of data may be useful for everyone
-  - [OwnCloud](https://www.cesnet.cz/en/services/data-storage-3/owncloud-16) storage from CESNET, 100 GB (and more upon request)
 - When **reusing data**, it is necessary to document filtering or selection if the complete dataset is not used.
 
+### Storing data
+- Secure storage (e.g., not on a USB drive) and backup to ensure that data is stored in at least two locations.
+- [Recommendations for the usage of storages](https://it.muni.cz/en/overviews/recommendations-for-the-usage-of-storages) is intended or MU but categorisation of data and suitable storages may be useful for everyone.
+- [OwnCloud](https://www.cesnet.cz/en/services/data-storage-3/owncloud-16) storage from CESNET, 100 GB (and more upon request). Other storage options are provided by e-INFRA, including object storage for terabytes of data: [Data Storage Services](https://docs.du.cesnet.cz/en/docs/introduction/introduction)
+
 ## FAIR principles
-Checklist [How FAIR are your data](https://zenodo.org/records/3739188).
+Checklist [How FAIR are your data](https://zenodo.org/records/3739188) ✅ 
 
 - **F**indable by both humans and machines thanks to descriptive metadata and persistent identifiers.
 - **A**ccessible thanks to trusted repositories.
 - **I**nteroperable thanks to open formats and standards.
-- **R**eusable  thanks to providing context through metadata and documentation.
+- **R**eusable thanks to providing context through metadata and documentation.
 
 More on FAIR principles on [GO FAIR](https://www.gofair.foundation/fair-principles)
 
